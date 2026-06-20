@@ -1,0 +1,324 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-sora: "Sora", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-accent-mint: #00C9A7;
+  --color-primary-dark: #0F172A;
+  --color-slate-medium: #475569;
+}
+
+/* --- MOMENTUM ELITE BRAND SYSTEM CONFIG --- */
+:root {
+  --momentum-brand: #00C9A7;
+  --momentum-accent: #7CF7E3;
+  --momentum-green: #10B981;
+  --momentum-blue: #3B82F6;
+  --momentum-warning: #F59E0B;
+  --momentum-risk: #EF4444;
+  --momentum-bg: #090B11;
+  --momentum-surface: #111622;
+  --momentum-surface-elevated: #161D2C;
+  --momentum-surface-secondary: #1F293D;
+  --momentum-text-primary: #F3F4F6;
+  --momentum-text-secondary: #D1D5DB;
+  --momentum-text-tertiary: #9CA3AF;
+}
+
+/* Force global container and viewport resets */
+body {
+  background-color: var(--momentum-bg) !important;
+  color: var(--momentum-text-primary) !important;
+  font-family: var(--font-sans);
+}
+
+/* App-wide general dark removal and light cards mapping */
+.bg-white,
+.bg-slate-50,
+.bg-slate-100,
+.bg-\[\#FCFDFC\],
+.bg-\[\#F8FAFC\],
+.bg-\[\#070A0F\],
+.bg-\[\#0A0D14\],
+.bg-\[\#0C101A\],
+.bg-slate-950,
+.bg-slate-900,
+.bg-slate-900\/80,
+.bg-slate-900\/60,
+.bg-slate-950\/75,
+.bg-slate-950\/85,
+.bg-slate-950\/50,
+.bg-slate-950\/40,
+.bg-slate-900\/35 {
+  background-color: var(--momentum-surface) !important;
+  color: var(--momentum-text-primary) !important;
+}
+
+.text-slate-800,
+.text-slate-850,
+.text-slate-900,
+.text-slate-700 {
+  color: var(--momentum-text-primary) !important;
+}
+
+/* Light border mapping to dark premium borders */
+.border-slate-100,
+.border-slate-150,
+.border-slate-200,
+.border-slate-250,
+.border-slate-300 {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Root level container backgrounds */
+.min-h-screen {
+  background-color: var(--momentum-bg) !important;
+  color: var(--momentum-text-primary) !important;
+}
+
+/* Light theme for direct selecting sidebar container */
+.lg\:w-96 {
+  background-color: var(--momentum-surface) !important;
+  border-right: 1px solid var(--momentum-surface-secondary) !important;
+  color: var(--momentum-text-primary) !important;
+}
+
+/* Clean cards and boxes */
+.p-4.bg-slate-900\/80,
+.p-3.bg-slate-900\/60,
+.p-3.bg-slate-900\/40,
+.p-3.bg-slate-900\/35,
+.bg-slate-950\/40,
+.bg-slate-900\/40 {
+  background-color: var(--momentum-surface-secondary) !important;
+}
+
+.p-3\.5.bg-slate-950,
+.p-3\.5.bg-slate-900 {
+  background-color: var(--momentum-surface) !important;
+  border: 1px solid rgba(15, 23, 42, 0.08) !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.02) !important;
+}
+
+/* Forms input fields, textareas, selects */
+input, select, textarea {
+  background-color: var(--momentum-surface) !important;
+  color: var(--momentum-text-primary) !important;
+  border: 1px solid #E2E8F0 !important;
+}
+input::placeholder {
+  color: var(--momentum-text-tertiary) !important;
+}
+
+/* Sub-panels, list items or buttons inside lists */
+.border-slate-800,
+.border-slate-850,
+.border-slate-900,
+.border-slate-950,
+.border-slate-905,
+.border-slate-900\/60,
+.border-slate-900\/40,
+.border-slate-800\/60,
+.border-slate-800\/80,
+.border-slate-900\/70,
+.border-slate-700,
+.border-white\/10 {
+  border-color: rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Bottom and Top Navigation Panels inside the frame mockup */
+.absolute.bottom-2.inset-x-0.h-10 {
+  background-color: var(--momentum-surface) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: var(--momentum-text-primary) !important;
+}
+
+/* OLED simulator bar */
+.h-7.bg-black {
+  background-color: var(--momentum-bg) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+.h-7.bg-black span {
+  color: var(--momentum-text-primary) !important;
+}
+.h-7.bg-black svg {
+  color: var(--momentum-brand) !important;
+}
+.w-24.h-4.bg-\[\#1E2530\] {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Touch targets & sliders indicators */
+.absolute.bottom-1.left-1\/2.w-32.h-1 {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Typography styles overrides */
+.text-white,
+.text-slate-100,
+.text-slate-200,
+.text-slate-50,
+h1, h2, h3, h4, h5, h6 {
+  color: var(--momentum-text-primary) !important;
+}
+
+.text-slate-300,
+.text-slate-400,
+.text-slate-450 {
+  color: var(--momentum-text-secondary) !important;
+}
+
+.text-slate-500,
+.text-slate-600 {
+  color: var(--momentum-text-tertiary) !important;
+}
+
+/* Momentum Score highlights */
+.text-emerald-400 {
+  color: var(--momentum-brand) !important;
+}
+.text-amber-400,
+.text-orange-400 {
+  color: var(--momentum-warning) !important;
+}
+.text-rose-400,
+.text-rose-500,
+.text-rose-600 {
+  color: var(--momentum-risk) !important;
+}
+
+/* Primary buttons and Mint branding targets */
+.text-\[\#00D4B4\] {
+  color: var(--momentum-brand) !important;
+}
+
+.bg-\[\#00D4B4\] {
+  background-color: var(--momentum-brand) !important;
+  color: #FFFFFF !important;
+}
+
+.bg-\[\#00D4B4\]\/10,
+.bg-\[\#00D4B4\]\/15,
+.bg-emerald-500\/10 {
+  background-color: rgba(0, 201, 167, 0.08) !important;
+  color: var(--momentum-brand) !important;
+  border: 1px solid rgba(0, 201, 167, 0.15) !important;
+}
+
+.hover\:bg-\[\#00B494\]:hover,
+.bg-\[\#00D4B4\]:hover {
+  background-color: #00B293 !important;
+  color: #FFFFFF !important;
+}
+
+/* Remove purple, neon blue gradient lines */
+.bg-gradient-to-r.from-\[\#00D4B4\].to-indigo-500,
+.bg-gradient-to-t.from-emerald-500.to-\[\#00D4B4\] {
+  background-image: linear-gradient(135deg, var(--momentum-brand) 0%, var(--momentum-green) 100%) !important;
+}
+
+/* Risk indicators, remove neon styles */
+.border-rose-400\/50,
+.bg-rose-400\/10 {
+  border-color: rgba(220, 38, 38, 0.2) !important;
+  background-color: rgba(220, 38, 38, 0.06) !important;
+  color: var(--momentum-risk) !important;
+}
+
+.border-emerald-500\/30,
+.bg-emerald-950\/10 {
+  border-color: rgba(22, 163, 74, 0.2) !important;
+  background-color: rgba(22, 163, 74, 0.06) !important;
+  color: var(--momentum-green) !important;
+}
+
+/* Slider and Progress tracks */
+.h-1.bg-slate-800,
+.bg-slate-800 {
+  background-color: var(--momentum-surface-secondary) !important;
+}
+
+/* Highlight / Active State Indicators */
+.bg-\[\#00D4B4\]\/5 {
+  background-color: rgba(0, 201, 167, 0.05) !important;
+}
+.shadow-\[\#00D4B4\]\/10,
+.shadow-md.shadow-\[\#00D4B4\]\/5 {
+  box-shadow: 0 4px 20px rgba(0, 201, 167, 0.1) !important;
+}
+
+/* Banner image overlays to ensure clean text contrast in light theme */
+.brightness-\[0\.55\] {
+  filter: brightness(0.4) !important;
+}
+
+/* Custom Scrollbars */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Pro / Indigo elements removal/mapping */
+.text-indigo-400,
+.text-indigo-300 {
+  color: var(--momentum-blue) !important;
+}
+.border-indigo-400,
+.border-indigo-500 {
+  border-color: rgba(37, 99, 235, 0.3) !important;
+}
+.bg-indigo-500,
+.bg-indigo-600 {
+  background-color: var(--momentum-blue) !important;
+  color: #FFFFFF !important;
+}
+.bg-indigo-500\/5,
+.bg-indigo-500\/10,
+.bg-indigo-505\/10 {
+  background-color: rgba(37, 99, 235, 0.06) !important;
+  color: var(--momentum-blue) !important;
+}
+.shadow-indigo-500\/5,
+.shadow-indigo-505\/5 {
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.1) !important;
+}
+
+/* Liquid OLED Chassis overrides */
+.relative.w-full.max-w-\[365px\]\.h-\[760px\] {
+  border-color: #1F293D !important;
+  background-color: var(--momentum-bg) !important;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Navigation button highlights */
+.text-slate-500.text-\[\#00D4B4\] {
+  color: var(--momentum-brand) !important;
+}
+
+/* S-Curve Graph Lines */
+svg path[stroke="#00D4B4"] {
+  stroke: var(--momentum-brand) !important;
+}
+svg path[stroke="rgba(0, 212, 180, 0.2)"] {
+  stroke: rgba(0, 201, 167, 0.2) !important;
+}
+svg circle[fill="#00D4B4"] {
+  fill: var(--momentum-brand) !important;
+}
+svg path[fill="url(#mintGrad)"] {
+  fill: url(#brandGrad) !important;
+}
+
+/* Hero Section Gradients */
+.bg-hero-gradient {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 45%, #E6FFFA 100%) !important;
+}
+
+/* Logo brand gradients */
+.bg-logo-gradient {
+  background: linear-gradient(135deg, #B9FFF5 0%, #00C9A7 50%, #0EA5A4 100%) !important;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Trajectory",
+  "description": "See where your financial life is heading — and get there sooner. Discover opportunities, predict outcomes, and accelerate your most important financial goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
